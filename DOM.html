@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tutorial</title>
+    <style>
+        .alert {
+            color: rgb(255, 255, 255);
+            background: rgb(211, 189, 241);
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="heading">Welcome</h1>
+        <p>Hello</p>
+    </header>
+    <p>🫶🏽✨Welcome to my ROOM☺️🎀</p>
+    <p>Mice's Room Rules:</p>
+        ✨DO NOT touch my stuff without permission!♡♡♡
+        🎀Respect the 3 Ms, MY SPACE, MY STUFF, MY BUSINESSS.♡♡♡
+        🌺You make a mess, YOU CLEAR IT UP.♡♡♡
+        🧸If you want to get in, YOU MUST bring snacks🍕or something for me.♡♡♡
+        😽KNOCK before you get in.♡♡♡
+        🍦Hours: 6am to 10pm.♡♡♡
+        👙I will happily accept gifts, but don't disturb me. Put it in front of my door.</p>
+
+        <p>Thing you should know...</p>
+        
+    <script>
+        /* Step One:- Creating a div and adding it to the document*/
+        let div = document.createElement('div');
+        div.id = "paragraph"
+        div.className = "alert";
+        div.innerHTML = "<p>🌺Yay! You made it! Here's a cookie🍪to celebrate!🐹</p>"; 
+        document.body.append(div);
+
+        /* Step two:- modifiying an HTML element*/
+        let heading = document.getElementById("heading");
+        heading.innerHTML = '&#128512';
+
+        /*Step three:- modfifying another HTML element*/
+        document.querySelector('header p').innerHTML = "<strong>Good Job!</strong>"
+    </script>
+</body>
+
+</html>
